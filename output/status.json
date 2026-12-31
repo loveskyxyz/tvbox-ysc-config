@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:02:43",
+  "updated_at": "2027-01-01 04:49:37",
   "repo": "loveskyxyz/tvbox-ysc-config",
   "sources": [
     {
@@ -21,7 +21,7 @@
       "name": "摸鱼",
       "ok": false,
       "used_url": null,
-      "error": "504 Server Error: Gateway Time-out for url: http://www.y456y.com/"
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "id": "wangerxiao",
